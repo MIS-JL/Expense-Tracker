@@ -1,0 +1,53 @@
+/*
+ * Stat cards, progress bars and the donut chart.
+ */
+
+.st {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.bar {
+  height: 8px;
+  background: var(--ln);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 6px 0;
+}
+
+.bar i {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.dn {
+  position: relative;
+  width: 150px;
+  flex: none;
+}
+
+.dn svg {
+  width: 100%;
+}
+
+.dn .c {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.ring {
+  stroke: var(--ln);
+}
+
+.lgd {
+  flex: 1;
+  min-width: 140px;
+}
+

@@ -1,0 +1,52 @@
+/*
+ * Page shell: top menu bar, page header and main content area.
+ */
+
+.app {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 14px;
+}
+
+.sb {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 8px 10px 8px 14px;
+  border-radius: var(--sb-radius);
+  margin-bottom: 20px;
+}
+
+.lg {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  gap: 4px;
+  margin: 0 auto;
+}
+
+main {
+  min-width: 0;
+}
+
+.hd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.ctl {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+

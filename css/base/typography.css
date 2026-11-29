@@ -1,0 +1,49 @@
+/*
+ * Typography: font family, sizes, headings and text styles.
+ * The font itself (Poppins) is loaded by the <link> tag in index.html.
+ */
+
+/* Page text */
+body {
+  color: var(--tx);
+  font-family: var(--font);
+  font-size: calc(14px * var(--fs));
+  line-height: 1.45;
+  transition: color .3s;
+}
+
+/* Headings */
+h1 {
+  font-size: calc(30px * var(--fs));
+  margin: 0;
+  letter-spacing: -.03em;
+  font-weight: var(--hw);
+  color: var(--hc);
+}
+
+h2 {
+  font-size: calc(16px * var(--fs));
+  margin: 0;
+  font-weight: var(--hw2);
+  color: var(--hc);
+}
+
+/* Text helpers */
+.mu {
+  color: var(--mu);
+  font-size: calc(12px * var(--fs));
+}
+
+.big {
+  font-size: calc(22px * var(--fs));
+  font-weight: 700;
+}
+
+.dg {
+  color: var(--dg);
+}
+
+.ok {
+  color: var(--ok);
+}
+
