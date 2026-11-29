@@ -1,0 +1,14 @@
+/*
+ * Small utility classes.
+ */
+
+.ttl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hide {
+  display: none;
+}
+

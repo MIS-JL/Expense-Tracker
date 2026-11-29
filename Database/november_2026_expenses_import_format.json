@@ -1,0 +1,674 @@
+{
+  "expenses": [
+    {
+      "id": "imp-001",
+      "date": "2026-11-01",
+      "cat": "Food",
+      "util": "",
+      "amount": 50.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Egg"
+    },
+    {
+      "id": "imp-002",
+      "date": "2026-11-02",
+      "cat": "Etc",
+      "util": "",
+      "amount": 18.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Candile"
+    },
+    {
+      "id": "imp-003",
+      "date": "2026-11-03",
+      "cat": "Food",
+      "util": "",
+      "amount": 25.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Pandisal"
+    },
+    {
+      "id": "imp-004",
+      "date": "2026-11-03",
+      "cat": "Food",
+      "util": "",
+      "amount": 70.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-005",
+      "date": "2026-11-03",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-006",
+      "date": "2026-11-03",
+      "cat": "Food",
+      "util": "",
+      "amount": 70.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "manggo Shake"
+    },
+    {
+      "id": "imp-007",
+      "date": "2026-11-03",
+      "cat": "Food",
+      "util": "",
+      "amount": 371.0,
+      "pay": "Creadit Card",
+      "card": "",
+      "note": "Dinner"
+    },
+    {
+      "id": "imp-008",
+      "date": "2026-11-04",
+      "cat": "Food",
+      "util": "",
+      "amount": 80.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-009",
+      "date": "2026-11-04",
+      "cat": "Food",
+      "util": "",
+      "amount": 120.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Machalatte"
+    },
+    {
+      "id": "imp-010",
+      "date": "2026-11-04",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 114.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-011",
+      "date": "2026-11-04",
+      "cat": "Utilities",
+      "util": "",
+      "amount": 1998.89,
+      "pay": "Creadit Card",
+      "card": "",
+      "note": "Meralco"
+    },
+    {
+      "id": "imp-012",
+      "date": "2026-11-06",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-013",
+      "date": "2026-11-06",
+      "cat": "Food",
+      "util": "",
+      "amount": 33.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Vitamilk"
+    },
+    {
+      "id": "imp-014",
+      "date": "2026-11-07",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-015",
+      "date": "2026-11-07",
+      "cat": "Food",
+      "util": "",
+      "amount": 30.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-016",
+      "date": "2026-11-07",
+      "cat": "Food",
+      "util": "",
+      "amount": 120.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Coffee"
+    },
+    {
+      "id": "imp-017",
+      "date": "2026-11-08",
+      "cat": "Food",
+      "util": "",
+      "amount": 30.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "lunch"
+    },
+    {
+      "id": "imp-018",
+      "date": "2026-11-08",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-019",
+      "date": "2026-11-09",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "wholeday Transpo"
+    },
+    {
+      "id": "imp-020",
+      "date": "2026-11-10",
+      "cat": "Food",
+      "util": "",
+      "amount": 80.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Tinapay"
+    },
+    {
+      "id": "imp-021",
+      "date": "2026-11-10",
+      "cat": "Utilities",
+      "util": "",
+      "amount": 1799.0,
+      "pay": "Creadit Card",
+      "card": "",
+      "note": "PLDT"
+    },
+    {
+      "id": "imp-022",
+      "date": "2026-11-10",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-023",
+      "date": "2026-11-11",
+      "cat": "Food",
+      "util": "",
+      "amount": 90.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-024",
+      "date": "2026-11-11",
+      "cat": "Food",
+      "util": "",
+      "amount": 60.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "manggo Shake"
+    },
+    {
+      "id": "imp-025",
+      "date": "2026-11-11",
+      "cat": "Food",
+      "util": "",
+      "amount": 80.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Tinapay"
+    },
+    {
+      "id": "imp-026",
+      "date": "2026-11-11",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-027",
+      "date": "2026-11-12",
+      "cat": "Food",
+      "util": "",
+      "amount": 213.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-028",
+      "date": "2026-11-12",
+      "cat": "CC Payment",
+      "util": "",
+      "amount": 1501.0,
+      "pay": "Online payment",
+      "card": "",
+      "note": "Atome"
+    },
+    {
+      "id": "imp-029",
+      "date": "2026-11-12",
+      "cat": "Etc",
+      "util": "",
+      "amount": 932.33,
+      "pay": "Online payment",
+      "card": "",
+      "note": "Shopee"
+    },
+    {
+      "id": "imp-030",
+      "date": "2026-11-12",
+      "cat": "CC Payment",
+      "util": "",
+      "amount": 7126.71,
+      "pay": "Online payment",
+      "card": "",
+      "note": "BDO"
+    },
+    {
+      "id": "imp-031",
+      "date": "2026-11-12",
+      "cat": "Food",
+      "util": "",
+      "amount": 213.0,
+      "pay": "Online payment",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-032",
+      "date": "2026-11-12",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-033",
+      "date": "2026-11-12",
+      "cat": "Food",
+      "util": "",
+      "amount": 37.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Pineapple juice"
+    },
+    {
+      "id": "imp-034",
+      "date": "2026-11-13",
+      "cat": "Food",
+      "util": "",
+      "amount": 100.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-035",
+      "date": "2026-11-13",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-036",
+      "date": "2026-11-14",
+      "cat": "Food",
+      "util": "",
+      "amount": 100.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-037",
+      "date": "2026-11-14",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 189.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-038",
+      "date": "2026-11-15",
+      "cat": "Food",
+      "util": "",
+      "amount": 85.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Water"
+    },
+    {
+      "id": "imp-039",
+      "date": "2026-11-15",
+      "cat": "Food",
+      "util": "",
+      "amount": 30.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-040",
+      "date": "2026-11-15",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-041",
+      "date": "2026-11-15",
+      "cat": "Etc",
+      "util": "",
+      "amount": 300.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Hair cut"
+    },
+    {
+      "id": "imp-042",
+      "date": "2026-11-16",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 155.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "wholeday Transpo"
+    },
+    {
+      "id": "imp-043",
+      "date": "2026-11-16",
+      "cat": "Food",
+      "util": "",
+      "amount": 220.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Taho"
+    },
+    {
+      "id": "imp-044",
+      "date": "2026-11-18",
+      "cat": "Food",
+      "util": "",
+      "amount": 100.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Tinapay"
+    },
+    {
+      "id": "imp-045",
+      "date": "2026-11-18",
+      "cat": "Etc",
+      "util": "",
+      "amount": 200.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Materials"
+    },
+    {
+      "id": "imp-046",
+      "date": "2026-11-19",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 260.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "wholeday Transpo"
+    },
+    {
+      "id": "imp-047",
+      "date": "2026-11-19",
+      "cat": "Etc",
+      "util": "",
+      "amount": 490.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Polo"
+    },
+    {
+      "id": "imp-048",
+      "date": "2026-11-20",
+      "cat": "Food",
+      "util": "",
+      "amount": 60.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-049",
+      "date": "2026-11-20",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 137.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "wholeday Transpo"
+    },
+    {
+      "id": "imp-050",
+      "date": "2026-11-21",
+      "cat": "Food",
+      "util": "",
+      "amount": 270.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Dinner"
+    },
+    {
+      "id": "imp-051",
+      "date": "2026-11-21",
+      "cat": "Food",
+      "util": "",
+      "amount": 158.0,
+      "pay": "Creadit Card",
+      "card": "",
+      "note": "Burger"
+    },
+    {
+      "id": "imp-052",
+      "date": "2026-11-22",
+      "cat": "Food",
+      "util": "",
+      "amount": 90.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-053",
+      "date": "2026-11-22",
+      "cat": "Food",
+      "util": "",
+      "amount": 70.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Dinner"
+    },
+    {
+      "id": "imp-054",
+      "date": "2026-11-22",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-055",
+      "date": "2026-11-23",
+      "cat": "Food",
+      "util": "",
+      "amount": 70.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "manggo Shake"
+    },
+    {
+      "id": "imp-056",
+      "date": "2026-11-23",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-057",
+      "date": "2026-11-24",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-058",
+      "date": "2026-11-24",
+      "cat": "Etc",
+      "util": "",
+      "amount": 500.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Mama"
+    },
+    {
+      "id": "imp-059",
+      "date": "2026-11-24",
+      "cat": "Etc",
+      "util": "",
+      "amount": 500.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Christmas Party"
+    },
+    {
+      "id": "imp-060",
+      "date": "2026-11-24",
+      "cat": "Utilities",
+      "util": "",
+      "amount": 997.5,
+      "pay": "Creadit Card",
+      "card": "",
+      "note": "Maynilad"
+    },
+    {
+      "id": "imp-061",
+      "date": "2026-11-24",
+      "cat": "Food",
+      "util": "",
+      "amount": 100.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Merdiya"
+    },
+    {
+      "id": "imp-062",
+      "date": "2026-11-25",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 138.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-063",
+      "date": "2026-11-26",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-064",
+      "date": "2026-11-27",
+      "cat": "Food",
+      "util": "",
+      "amount": 213.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Lunch"
+    },
+    {
+      "id": "imp-065",
+      "date": "2026-11-27",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    },
+    {
+      "id": "imp-066",
+      "date": "2026-11-27",
+      "cat": "CC Payment",
+      "util": "",
+      "amount": 11617.26,
+      "pay": "Online payment",
+      "card": "",
+      "note": "Metrobank"
+    },
+    {
+      "id": "imp-067",
+      "date": "2026-11-28",
+      "cat": "Transpo",
+      "util": "",
+      "amount": 110.0,
+      "pay": "Cash",
+      "card": "",
+      "note": "Wholeday Transpo"
+    }
+  ]
+}

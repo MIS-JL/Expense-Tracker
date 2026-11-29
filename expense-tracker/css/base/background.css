@@ -1,0 +1,29 @@
+/*
+ * Page background: the dark gradient plus the copper/silver glow swirl.
+ * The swirl image lives in assets/img/background-swirl.svg.
+ */
+
+body {
+  background: var(--bgm) fixed;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  opacity: var(--glow-o);
+  background: radial-gradient(540px 340px at 30% 16%,rgba(255,122,26,.3),transparent 70%),radial-gradient(560px 380px at 68% 24%,rgba(160,176,205,.2),transparent 70%),url("../../assets/img/background-swirl.svg") center top/cover no-repeat;
+}
+
+/* Your own background image (Settings > Background). Empty by default. */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background: var(--bg-user);
+  filter: var(--bg-filter);
+  transform: var(--bg-transform);
+}
