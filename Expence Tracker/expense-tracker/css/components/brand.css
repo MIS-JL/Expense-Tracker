@@ -1,0 +1,25 @@
+/*
+ * Logo in the top-left corner of the menu bar.
+ */
+
+.lgi {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  color: var(--tx);
+  background: #f5f6fa;
+  border: 1px solid var(--bd);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.5),0 4px 12px rgba(0,0,0,.25);
+  border-color: rgba(255,255,255,.55);
+}
+
+.lgi img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  padding: 4px;
+}
+

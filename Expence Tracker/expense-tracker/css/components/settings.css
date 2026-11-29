@@ -1,0 +1,166 @@
+/*
+ * Settings menu: a panel that slides in from the right so you can see your changes live.
+ */
+
+.ov.drawer {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  place-items: stretch end;
+  padding: 12px;
+  pointer-events: none;
+}
+
+.ov.drawer > .card {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 440px;
+  height: 100%;
+  max-height: none;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.stabs {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin: 12px 0 4px;
+  padding-bottom: 4px;
+}
+
+.stabs button {
+  white-space: nowrap;
+  padding: 6px 12px;
+}
+
+.stabs button.on,
+.seg button.on {
+  background: var(--acs);
+  box-shadow: inset 0 0 0 1px var(--bd);
+}
+
+.seg {
+  display: flex;
+  gap: 6px;
+}
+
+.stbody {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.srow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--ln);
+}
+
+.srow > label:first-child {
+  margin: 0;
+  color: var(--tx);
+  font-size: calc(13px * var(--fs));
+}
+
+.sctl {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.srow input[type=range] {
+  width: 140px;
+  padding: 0;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  accent-color: var(--ac);
+}
+
+.srow input[type=color] {
+  width: 44px;
+  height: 34px;
+  padding: 2px;
+  cursor: pointer;
+}
+
+.srow input[type=checkbox] {
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  accent-color: var(--ac);
+}
+
+.srow select,
+.srow input[type=text] {
+  max-width: 200px;
+}
+
+.mini {
+  padding: 3px 10px;
+  font-size: calc(12px * var(--fs));
+}
+
+button[disabled] {
+  opacity: .4;
+  cursor: default;
+}
+
+.filebtn {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--tx);
+  background: var(--inp);
+  border: 1px solid var(--bd);
+  border-radius: var(--btn-radius);
+  box-shadow: inset 0 1px 0 var(--hl);
+}
+
+.shd {
+  margin: 18px 0 6px;
+  font-weight: 600;
+}
+
+.smode {
+  margin: 4px 0 8px;
+  color: var(--mu);
+  font-size: calc(12px * var(--fs));
+}
+
+.presets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.preset {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 14px;
+}
+
+.preset i {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, .4);
+}
+
+@media (max-width: 820px) {
+  .ov.drawer > .card {
+    max-width: none;
+  }
+}
