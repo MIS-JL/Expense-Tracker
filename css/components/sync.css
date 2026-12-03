@@ -1,0 +1,32 @@
+/*
+ * Sync window (Sync with GitHub).
+ */
+
+.ov .sync-card {
+  max-width: 520px;
+}
+
+.sy-help {
+  margin-top: 12px;
+  color: var(--mu);
+  font-size: calc(13px * var(--fs));
+}
+
+.sy-help summary {
+  cursor: pointer;
+  color: var(--tx);
+  font-weight: 600;
+}
+
+.sy-help ol {
+  margin: 8px 0;
+  padding-left: 20px;
+}
+
+.sy-help li {
+  margin: 4px 0;
+}
+
+#syb.on {
+  box-shadow: inset 0 0 0 1.5px var(--ac);
+}

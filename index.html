@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Expense Tracker</title>
+
+<!-- Font: Poppins (Google Fonts). Without internet the browser uses a standard font instead. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tab icon -->
+<link rel="icon" type="image/png" href="assets/img/logo.png">
+<link rel="apple-touch-icon" href="assets/img/logo.png">
+
+<!-- Styles. The ORDER matters: later files can override earlier ones. -->
+<link rel="stylesheet" href="css/base/variables.css">  <!-- Design tokens (colors, shadows) -->
+<link rel="stylesheet" href="css/base/reset.css">  <!-- Resets -->
+<link rel="stylesheet" href="css/base/typography.css">  <!-- Fonts and text -->
+<link rel="stylesheet" href="css/base/background.css">  <!-- Page background -->
+<link rel="stylesheet" href="css/components/glass.css">  <!-- Glass surfaces -->
+<link rel="stylesheet" href="css/layout/app-shell.css">  <!-- Top bar, header, main area -->
+<link rel="stylesheet" href="css/layout/grid.css">  <!-- Grids and rows -->
+<link rel="stylesheet" href="css/components/brand.css">  <!-- Logo -->
+<link rel="stylesheet" href="css/components/navigation.css">  <!-- Tabs -->
+<link rel="stylesheet" href="css/components/forms.css">  <!-- Inputs and dropdowns -->
+<link rel="stylesheet" href="css/components/buttons.css">  <!-- Buttons -->
+<link rel="stylesheet" href="css/components/stats-charts.css">  <!-- Stat boxes, bars, donut -->
+<link rel="stylesheet" href="css/components/lists-tables.css">  <!-- Lists and tables -->
+<link rel="stylesheet" href="css/components/modals.css">  <!-- Pop-up forms -->
+<link rel="stylesheet" href="css/components/credit-cards.css">  <!-- Credit card tiles -->
+<link rel="stylesheet" href="css/components/icons.css">  <!-- Icons -->
+<link rel="stylesheet" href="css/components/user-switcher.css">  <!-- User button -->
+<link rel="stylesheet" href="css/components/settings.css">  <!-- Settings panel -->
+<link rel="stylesheet" href="css/components/calendar.css">  <!-- Calendar popup -->
+<link rel="stylesheet" href="css/components/sync.css">  <!-- Sync window -->
+<link rel="stylesheet" href="css/layout/layout-sidebar.css">  <!-- Optional left-sidebar layout -->
+<link rel="stylesheet" href="css/components/mobile-nav.css">  <!-- Phone menu (hamburger + drawer) -->
+<link rel="stylesheet" href="css/utilities.css">  <!-- Small helpers -->
+<link rel="stylesheet" href="css/responsive.css">  <!-- Phone / small screen rules (keep last) -->
+</head>
+<body><div class="app">
+<aside class="sb"><button class="b2 hb" id="mnu" data-i="menu" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"></button><div class="lg"><span class="lgi"><img src="assets/img/logo.png" alt="Expense Tracker logo"></span><div><b>Expenses</b><div class="mu">Tracker</div></div></div>
+<nav><button class="nb on" data-v="dash" data-i="grid">Dashboard</button><button class="nb" data-v="tx" data-i="receipt">Transactions</button><button class="nb" data-v="cc" data-i="card">Credit Cards</button><button class="nb" data-v="ln" data-i="bank">Loans</button></nav><button class="b2" id="um" aria-label="Users"><span class="av" id="avl">M</span><span id="unm">Main</span></button><button class="b2" id="th" aria-label="Switch between dark and light mode"></button><button class="b2" id="stg" data-i="gear">Settings</button><button class="b2" id="syb" data-i="cloud" aria-label="Sync with GitHub"><span id="sylbl">Sync</span></button></aside>
+<main>
+<div class="hd"><div><h1 id="ttl">Dashboard</h1><div class="mu">Track your spending and credit card balances</div></div>
+<div class="ctl"><input type="month" id="mo" aria-label="Month"><button class="b2" id="all">All time</button><button class="b2" id="calb" data-i="calendar" aria-label="Open calendar"><span id="callbl">Calendar</span></button><button id="addb" data-i="plus">Add expense</button></div></div>
+
+<section id="v-dash">
+<div class="g4" id="stats"></div>
+<div class="g2">
+<div class="card"><h2>Expenses overview</h2><div class="sp" style="margin-top:12px;flex-wrap:wrap;gap:16px" id="ov"></div></div>
+<div class="card"><h2>Expenses trend</h2><div class="mu" id="trs"></div><div id="trend" style="margin-top:8px"></div></div>
+</div>
+<div class="g2">
+<div class="card"><h2 style="margin-bottom:6px">Category totals</h2><div id="cats"></div></div>
+<div class="card"><h2 style="margin-bottom:6px">Credit card balances</h2><div id="bal"></div></div>
+</div>
+<div class="card"><div class="sp"><h2>Recent transactions</h2><button class="lk" data-v="tx">View all</button></div><div class="dfb hide" id="dfr"></div><div id="rec"></div></div>
+</section>
+
+<section id="v-tx" class="hide"><div class="card"><div class="sp" style="flex-wrap:wrap;margin-bottom:6px"><h2>All transactions</h2><div class="ctl"><select id="xs" aria-label="Download range"><option value="month">Selected month</option><option value="year">Selected year</option><option value="all">All data</option></select><button class="b2" id="xi" data-i="upload">Import</button><input type="file" id="xf" accept=".json,application/json" class="hide"><button id="xd" data-i="download">Download CSV</button></div></div><div class="mu" id="xmsg" style="margin-bottom:8px">Month and year follow the month picker at the top.</div><div class="dfb hide" id="dfb"></div><div class="scroll"><table><thead><tr><th>Date</th><th>Type</th><th>Note</th><th>Amount</th><th>Paid with</th><th>Card</th><th></th></tr></thead><tbody id="list"></tbody></table></div><div class="mu" id="empty"></div></div></section>
+<section id="v-cc" class="hide"><div style="margin-bottom:14px"><button id="addcc" data-i="plus">Add credit card</button></div><div class="ccg" id="ccs"></div></section>
+<section id="v-ln" class="hide"><div style="margin-bottom:14px"><button id="addln" data-i="plus">Add loan</button></div><div class="g2" id="lns"></div></section>
+</main></div>
+
+<div class="ov hide" id="md"><div class="card">
+<div class="sp" style="margin-bottom:12px"><h2>Add expense</h2><button class="b2" id="cl" aria-label="Close" data-i="x"></button></div>
+<div class="fg">
+<div><label for="d">Date</label><input type="date" id="d"></div>
+<div><label for="c">Category</label><select id="c"><option>Food</option><option>Transportation</option><option>Utilities</option><option>Etc</option><option>Credit Card</option></select></div>
+<div style="grid-column:1/-1;display:flex;gap:8px;align-items:center"><button type="button" class="b2" id="ncb" data-i="plus">New category</button><div class="pay hide" id="ncr" style="margin:0;flex:1"><input id="ncn" placeholder="Category name"><button type="button" id="ncs">Add</button></div></div>
+<div id="uw" class="hide"><label for="u">Utility type</label><select id="u"><option>Electricity</option><option>Internet</option><option>Water</option></select></div>
+<div><label for="a">Amount (₱)</label><input type="number" id="a" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+<div><label for="p">Paid with</label><select id="p"><option>Cash</option><option>Online payment</option><option>Credit card</option></select></div>
+<div id="lsw" class="hide" style="grid-column:1/-1"><label for="lsel">Select loan</label><select id="lsel" style="width:100%"></select><div class="mu" id="lhint" style="margin-top:4px"></div></div>
+<div id="kw" class="hide"><label for="k" id="kl">Credit card</label><select id="k"></select></div>
+<div id="chint" class="mu" style="grid-column:1/-1"></div>
+<div><label for="n">Note (optional)</label><input id="n" placeholder="e.g. lunch"></div>
+</div>
+<div style="margin-top:14px"><button id="add" style="width:100%">Add expense</button></div>
+<div class="mu" id="msg" style="margin-top:6px"></div>
+</div></div>
+
+<div class="ov hide" id="cm"><div class="card">
+<div class="sp" style="margin-bottom:12px"><h2 id="cmt">Add credit card</h2><button class="b2" id="cclose" aria-label="Close" data-i="x"></button></div>
+<div class="fg">
+<div><label for="cname">Card name</label><input id="cname" placeholder="e.g. BDO Gold"></div>
+<div style="grid-column:1/-1"><label class="chk" style="margin-top:0"><input type="checkbox" id="cshare"> Share credit limit with another card</label></div>
+<div id="cshw" class="hide" style="grid-column:1/-1"><label for="cshs">Shares one limit with</label><select id="cshs" style="width:100%"></select><div class="mu" style="margin-top:4px">Both cards use one combined limit. Set the limit on the card you choose here.</div></div>
+<div><label for="climit">Credit limit (₱)</label><input type="number" id="climit" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+<div><label for="cavail">Available credit limit (₱)</label><input type="number" id="cavail" min="0" step="0.01" inputmode="decimal" placeholder="Same as limit"></div>
+<div><label for="ccut">Statement cut-off day (1-31)</label><input type="number" id="ccut" min="1" max="31" step="1" inputmode="numeric" placeholder="e.g. 25"></div>
+<div><label for="cdue">Payment due day (1-31)</label><input type="number" id="cdue" min="1" max="31" step="1" inputmode="numeric" placeholder="e.g. 15"></div>
+<div><label for="ccol">Card color</label><input type="color" id="ccol" value="#5b4ee8"></div>
+<div><label for="ctxc">Text color</label><input type="color" id="ctxc" value="#ffffff"></div>
+<div style="grid-column:1/-1"><label for="ctext">Card text (optional)</label><input id="ctext" placeholder="e.g. Groceries card"></div>
+</div>
+<div style="margin-top:14px;display:flex;gap:8px"><button id="csave" style="flex:1">Save card</button><button class="x" id="cdel">Delete card</button></div>
+<div class="mu" id="cmsg" style="margin-top:6px"></div>
+</div></div>
+
+<div class="ov hide" id="ud"><div class="card">
+<div class="sp" style="margin-bottom:12px"><h2>Users</h2><button class="b2" id="uclose" aria-label="Close" data-i="x"></button></div>
+<div id="ulist"></div>
+<div style="margin-top:14px"><label for="uname">Add new user</label><div class="pay"><input id="uname" placeholder="Name"><button id="uadd" data-i="plus">Add</button></div></div>
+<div class="mu" id="umsg" style="margin-top:6px"></div>
+</div></div>
+
+<div class="ov hide" id="ldm"><div class="card">
+<div class="sp" style="margin-bottom:12px"><h2>Add loan</h2><button class="b2" id="ldx" aria-label="Close" data-i="x"></button></div>
+<div class="fg">
+<div><label for="lname">Loan name (optional)</label><input id="lname" placeholder="e.g. Cash loan"></div>
+<div><label for="ldate">Date</label><input type="date" id="ldate"></div>
+<div><label for="lty">Loan type</label><select id="lty"></select></div>
+<div style="grid-column:1/-1;display:flex;gap:8px;align-items:center"><button type="button" class="b2" id="lnb" data-i="plus">New loan type</button><div class="pay hide" id="lnr" style="margin:0;flex:1"><input id="lnn" placeholder="Loan type name"><button type="button" id="lna">Add</button></div></div>
+<div id="lpw"><label for="lpm">Usually paid with</label><select id="lpm"><option>Cash</option><option>Online payment</option><option>Credit card</option></select></div>
+<div id="lcw" class="hide"><label for="lcd" id="lcl">Credit card used</label><select id="lcd"></select></div>
+<div><label for="lt">Total Loan Amount (₱)</label><input type="number" id="lt" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+<div><label for="lm">Monthly Payment (₱)</label><input type="number" id="lm" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+<div><label for="ls">Start Payment Month</label><input type="month" id="ls"></div>
+<div><label for="le">End Payment Month</label><input type="month" id="le"></div>
+<div><label for="lrt">Interest rate (%)</label><input type="number" id="lrt" min="0" step="0.01" inputmode="decimal" placeholder="e.g. 3.5"></div>
+<div><label for="lpd">Loan payment: amount already paid (₱)</label><input type="number" id="lpd" min="0" step="0.01" inputmode="decimal" placeholder="0.00"></div>
+<div id="ldh" class="mu" style="grid-column:1/-1"></div>
+</div>
+<div style="margin-top:14px"><button id="lds" style="width:100%">Add loan</button></div>
+<div class="mu" id="ldmsg" style="margin-top:6px"></div>
+</div></div>
+
+<!-- Phone menu drawer (js/features/mobile-nav.js). Only visible on small screens. -->
+<div class="mnav" id="mnav" aria-hidden="true">
+<div class="mnav-ov" id="mnavov"></div>
+<aside class="mnav-panel" role="dialog" aria-label="Menu">
+<div class="mnav-top"><div class="lg"><span class="lgi"><img src="assets/img/logo.png" alt="Expense Tracker logo"></span><div><b>Expenses</b><div class="mu">Tracker</div></div></div><button class="b2" id="mnavx" data-i="x" aria-label="Close menu"></button></div>
+<nav class="mnav-list">
+<button class="nb on" data-v="dash" data-i="grid">Dashboard</button>
+<button class="nb" data-v="tx" data-i="receipt">Transactions</button>
+<button class="nb" data-v="cc" data-i="card">Credit Cards</button>
+<button class="nb" data-v="ln" data-i="bank">Loans</button>
+<div class="mnav-sep"></div>
+<button class="nb" data-mact="add" data-i="plus">Add expense</button>
+<button class="nb" data-mact="cal" data-i="calendar">Calendar</button>
+<button class="nb" data-mact="sync" data-i="cloud">Sync</button>
+<button class="nb" data-mact="settings" data-i="gear">Settings</button>
+<button class="nb" data-mact="theme" id="mnavth"></button>
+</nav>
+</aside>
+</div>
+
+<!-- Calendar popup (js/features/calendar.js) -->
+<div class="ov hide" id="calm"><div class="card cal-card">
+<div class="sp"><h2>Calendar</h2><button class="b2" id="calx" aria-label="Close" data-i="x"></button></div>
+<div class="cal-nav"><button class="b2" id="calp" data-i="left" aria-label="Previous month"></button><select id="calmo" aria-label="Month"></select><select id="calyr" aria-label="Year"></select><button class="b2" id="caln" data-i="right" aria-label="Next month"></button></div>
+<div class="cal-grid cal-head"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+<div class="cal-grid" id="calg"></div>
+<div class="cal-legend mu"><i></i> Has transactions <i class="sel" style="margin-left:10px"></i> Selected date</div>
+<div class="cal-foot"><button id="calt">Today</button><button class="b2" id="calc">Clear date</button></div>
+<div class="mu" id="calinfo" style="margin-top:8px"></div>
+</div></div>
+
+<!-- Sync window (filled by js/sync/sync-ui.js) -->
+<div class="ov hide" id="sym"></div>
+
+<!-- Settings panel (filled by js/settings/ui.js) -->
+<div class="ov drawer hide" id="stm"></div>
+
+<!-- Scripts. The ORDER matters: each file can use what the earlier files define. -->
+<script src="js/config/constants.js"></script>  <!-- Constants -->
+<script src="js/config/icons.js"></script>  <!-- Icons -->
+<script src="js/core/state.js"></script>  <!-- Shared state -->
+<script src="js/core/dom.js"></script>  <!-- DOM helpers -->
+<script src="js/core/format.js"></script>  <!-- Formatting -->
+<script src="js/core/expense-helpers.js"></script>  <!-- Expense helpers -->
+<script src="js/core/storage.js"></script>  <!-- Saving / loading -->
+<script src="js/render/components.js"></script>  <!-- HTML pieces -->
+<script src="js/render/form-options.js"></script>  <!-- Dropdown options -->
+<script src="js/render/dashboard.js"></script>  <!-- render(): draws the page -->
+<script src="js/render/views.js"></script>  <!-- Tabs -->
+<script src="js/features/theme.js"></script>  <!-- Dark / Light -->
+<script src="js/features/categories.js"></script>  <!-- Categories -->
+<script src="js/features/expense-form.js"></script>  <!-- Add expense form -->
+<script src="js/features/loans.js"></script>  <!-- Loans -->
+<script src="js/features/cards.js"></script>  <!-- Credit cards -->
+<script src="js/features/users.js"></script>  <!-- Users -->
+<script src="js/features/export-import.js"></script>  <!-- CSV export / import -->
+<script src="js/features/calendar.js"></script>  <!-- Calendar -->
+<script src="js/features/mobile-nav.js"></script>  <!-- Phone menu -->
+<script src="js/sync/github-api.js"></script>  <!-- Sync: GitHub calls -->
+<script src="js/sync/data-merge.js"></script>  <!-- Sync: snapshot and merge -->
+<script src="js/sync/sync-engine.js"></script>  <!-- Sync: the engine -->
+<script src="js/sync/sync-ui.js"></script>  <!-- Sync: the window -->
+<script src="js/settings/defaults.js"></script>  <!-- Settings: defaults and presets -->
+<script src="js/settings/store.js"></script>  <!-- Settings: load / save -->
+<script src="js/settings/apply.js"></script>  <!-- Settings: apply to the page -->
+<script src="js/settings/ui.js"></script>  <!-- Settings: the menu -->
+<script src="js/features/global-events.js"></script>  <!-- Click handlers -->
+<script src="js/main.js"></script>  <!-- Start-up (keep last) -->
+</body></html>

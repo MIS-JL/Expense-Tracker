@@ -1,0 +1,46 @@
+/*
+ * Alternative layout: menu on the left instead of the top bar.
+ * Turned on from Settings > Layout (the page gets data-layout="sidebar").
+ * Only used on large screens; phones always use the top bar.
+ */
+
+@media (min-width: 821px) {
+  html[data-layout="sidebar"] .app {
+    display: grid;
+    grid-template-columns: 236px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+    max-width: calc(var(--maxw) + 260px);
+  }
+
+  html[data-layout="sidebar"] .sb {
+    position: sticky;
+    top: 14px;
+    flex-direction: column;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    gap: 10px;
+    height: calc(100vh - 28px);
+    margin-bottom: 0;
+    padding: 16px 12px;
+    border-radius: var(--radius);
+  }
+
+  html[data-layout="sidebar"] .lg {
+    padding: 4px 6px 10px;
+  }
+
+  html[data-layout="sidebar"] nav {
+    flex-direction: column;
+    margin: 0;
+  }
+
+  html[data-layout="sidebar"] .nb {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  html[data-layout="sidebar"] #um {
+    margin-top: auto;
+  }
+}

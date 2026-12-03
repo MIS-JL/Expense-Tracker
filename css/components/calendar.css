@@ -1,0 +1,136 @@
+/*
+ * Calendar popup and the banner shown above the transaction lists when a date is picked.
+ */
+
+.ov .cal-card {
+  max-width: 380px;
+}
+
+.cal-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.cal-nav select {
+  flex: 1;
+  min-width: 0;
+}
+
+.cal-nav button {
+  padding: 8px 10px;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.cal-head span {
+  text-align: center;
+  padding: 4px 0;
+  color: var(--mu);
+  font-size: calc(12px * var(--fs));
+}
+
+/* A day. Normal days have no background; .has = has transactions; .sel = picked date */
+.cal-day {
+  position: relative;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: var(--tx);
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+  font-weight: 500;
+  font-size: calc(13px * var(--fs));
+  cursor: pointer;
+}
+
+.cal-blank {
+  visibility: hidden;
+  cursor: default;
+}
+
+.cal-day.has {
+  font-weight: 700;
+  background: var(--acs);
+  box-shadow: inset 0 0 0 1.5px var(--ac);
+}
+
+.cal-day.has::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ac);
+}
+
+.cal-day.sel {
+  font-weight: 700;
+  color: var(--btnt);
+  background: var(--btn);
+  box-shadow: var(--btns);
+}
+
+.cal-day.sel::after {
+  background: var(--btnt);
+}
+
+.cal-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+
+.cal-legend i {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 6px;
+  background: var(--acs);
+  box-shadow: inset 0 0 0 1.5px var(--ac);
+}
+
+.cal-legend i.sel {
+  background: var(--btn);
+  box-shadow: none;
+}
+
+.cal-foot {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.cal-foot button {
+  flex: 1;
+}
+
+#calb.on {
+  box-shadow: inset 0 0 0 1.5px var(--ac);
+}
+
+/* Banner above the lists: "Showing transactions for ..." */
+.dfb {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+  padding: 8px 14px;
+  border-radius: 14px;
+  background: var(--acs);
+  box-shadow: inset 0 0 0 1px var(--bd);
+  font-size: calc(13px * var(--fs));
+}
